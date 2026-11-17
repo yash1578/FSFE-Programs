@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Employee Registration Form</title>
+</head>
+
+<body align="center" style="background-color:rgb(242, 229, 118);">
+    <h2>Employee Registration Form</h2>
+
+    <form>
+        <label>Employee Name:</label>
+        <input type="text" name="ename">
+        <br><br>
+        <label>Password:</label>
+        <input type="password" name="password">
+        <br><br>
+        <label>Email:</label>
+        <input type="email" name="email">
+        <br><br>
+        <label>Phone Number:</label>
+        <input type="text" pattern="[0-9]" placeholder="Phone Number">
+        <br><br>
+        <label>Age:</label>
+        <input type="number" name="age">
+        <br><br>
+     <label>Date of Birth</label>
+    <input type="date" name="dob">
+    <br><br> 
+        <label>Preferred interview time:</label>
+        <input type="time" name="interview_time">
+        <br><br>
+        <label>Gender</label>
+        <input type="radio" name="gender">Male
+        <input type="radio" name="gender">Female
+        <br><br>
+         <label>Skills:</label>
+    <input type="checkbox" name="skills">HTML
+    <input type="checkbox" name="skills">CSS
+    <input type="checkbox" name="skills">JAVA
+    <br><br>
+   <label>Select Department:</label>
+    <select name="department">
+        <option>CSE</option>
+        <option>IT</option>
+        <option>EEE</option>
+        <option>ECE</option>
+    </select>
+    <br><br>
+    <label>Upload Resume:</label>
+    <input type="file" name="resume">
+    <br><br>
+     <label>Address:</label>
+    <textarea rows="4" cols="30"></textarea>
+    <br><br>
+    <label>Work Experience:</label>
+    <input type="range" min="0" max="20" name="experience">
+     </p>
+<br><br>
+    <p>
+      <label>LinkedIn Profile:</label>
+      <input type="url" placeholder="Enter LinkedIn URL">
+    </p>
+<br><br>
+    <button type="submit">Register</button>
+    <button type="reset">reset</button>
